@@ -34,6 +34,12 @@
   <br/>
 
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=perera99-msd&theme=react-dark&bg_color=0D1117&color=14FAD2&line=F8D347&point=14FAD2&area=true&hide_border=true" alt="Contribution Graph" />
+
+  <br/><br/>
+
+  <a href="https://git-wrapped.com/profiles/perera99-msd?theme=2">
+    <img src="https://git-wrapped.com/api/github/wrapped-card?username=perera99-msd&theme=2" alt="My 2026 GitHub Wrapped" />
+  </a>
 </div>
 
 <br />
@@ -44,7 +50,7 @@
 
 <div align="center">
 
-  
+  
   **Languages**<br/>
   <img src="https://skillicons.dev/icons?i=java,javascript,typescript,python,cpp,php,c" alt="Languages" height="45" />
   <br/><br/>
@@ -77,9 +83,9 @@
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:msdperera99@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=diet&logoColor=white" alt="Email" />
   </a>
-  <a href="https://dimalshaperera.dev/" target="_blank">
+  <a href="https://dimalshapereta.dev/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-14FAD2?style=for-the-badge&logo=About.me&logoColor=black" alt="Portfolio" />
   </a>
   <a href="https://cal.com/msd-perera" target="_blank">
